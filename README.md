@@ -1,5 +1,5 @@
 # Airline Industry Analysis
-### Capstone project | Data Analytics
+**Capstone project | Data Analytics**
 
 ## Project Overview
 
